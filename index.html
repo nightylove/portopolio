@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- Primary Meta Tags -->
+    <title>Portfolio | Rahmadi Subagio - Web Developer & Creative Problem Solver</title>
+    <meta name="title" content="Portfolio | Rahmadi Subagio - Web Developer & Creative Problem Solver">
+    <meta name="description" content="Portfolio of Rahmadi Subagio — Web developer, creative thinker, and problem solver. View my projects, skills, and contact information.">
+    <meta name="keywords" content="portfolio, web developer, Rahmadi Subagio, Python, HTML, CSS, JavaScript">
+    <meta name="author" content="Rahmadi Subagio">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rahmadi-subagio.github.io/portfolio/">
+    <meta property="og:title" content="Portfolio | Rahmadi Subagio">
+    <meta property="og:description" content="Web developer, creative thinker, and problem solver. View my projects and skills.">
+    <meta property="og:image" content="rahmadi_01.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://rahmadi-subagio.github.io/portfolio/">
+    <meta property="twitter:title" content="Portfolio | Rahmadi Subagio">
+    <meta property="twitter:description" content="Web developer, creative thinker, and problem solver. View my projects and skills.">
+    <meta property="twitter:image" content="rahmadi_01.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="rahmadi_01.png">
+    
+    <!-- Preconnect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <style>
+        /* ================= CSS CUSTOM PROPERTIES ================= */
+        :root {
+            /* Colors */
+            --color-bg: #0a0a0f;
+            --color-bg-secondary: #111;
+            --color-bg-tertiary: #181818;
+            --color-text: #fff;
+            --color-text-secondary: #aaa;
+            --color-text-muted: #666;
+            --color-primary: #6366f1;
+            --color-primary-hover: #4f46e5;
+            --color-accent: #ec4899;
+            --color-accent-cyan: #06b6d4;
+            --color-border: #222;
+            --color-border-hover: #444;
+            
+            /* Gradients */
+            --gradient-primary: linear-gradient(45deg, #6366f1, #ec4899);
+            --gradient-secondary: linear-gradient(45deg, #6366f1, #06b6d4);
+            
+            /* Spacing */
+            --spacing-xs: 8px;
+            --spacing-sm: 16px;
+            --spacing-md: 24px;
+            --spacing-lg: 40px;
+            --spacing-xl: 60px;
+            --spacing-xxl: 80px;
+            
+            /* Border Radius */
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 18px;
+            --radius-xl: 25px;
+            
+            /* Transitions */
+            --transition-fast: 0.2s ease;
+            --transition-normal: 0.3s ease;
+            --transition-slow: 0.4s ease;
+            
+            /* Container */
+            --container-max: 1100px;
+            --container-padding: 80px;
+        }
+        
+        /* ================= RESET & BASE ================= */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        /* Skip to Content Link for Accessibility */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--color-primary);
+            color: white;
+            padding: 8px 16px;
+            z-index: 10000;
+            text-decoration: none;
+            border-radius: 0 0 var(--radius-sm) 0;
+            transition: top var(--transition-fast);
+        }
+        
+        .skip-link:focus {
+            top: 0;
+        }
+        
+        /* Focus Styles */
+        a:focus, button:focus {
+            outline: 2px solid var(--color-primary);
+            outline-offset: 2px;
+        }
+        
+        /* ================= TYPOGRAPHY ================= */
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        
+        h1 { font-size: clamp(36px, 5vw, 52px); }
+        h2 { font-size: clamp(28px, 4vw, 40px); }
+        h3 { font-size: clamp(20px, 3vw, 24px); }
+        
+        p {
+            color: var(--color-text-secondary);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color var(--transition-fast);
+        }
+        
+        /* ================= LAYOUT ================= */
+        .container {
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+        
+        .section {
+            padding: var(--spacing-xxl) var(--spacing-lg);
+        }
+        
+        @media (max-width: 768px) {
+            :root {
+                --container-padding: 30px;
+            }
+            .section {
+                padding: var(--spacing-xl) var(--container-padding);
+            }
+        }
+        
+        /* ================= NAVIGATION ================= */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px var(--spacing-xl);
+            background: rgba(10, 10, 15, 0.85);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            z-index: 1000;
+            transition: padding var(--transition-normal), background var(--transition-normal);
+        }
+        
+        .navbar.scrolled {
+            padding: 14px var(--spacing-xl);
+            background: rgba(10, 10, 15, 0.95);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .navbar-logo {
+            font-weight: 800;
+            font-size: 22px;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.5px;
+        }
+        
+        .navbar-menu {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+            list-style: none;
+        }
+        
+        .navbar-link {
+            color: var(--color-text-secondary);
+            padding: 10px 18px;
+            border-radius: var(--radius-md);
+            transition: all var(--transition-normal);
+            font-weight: 500;
+            font-size: 14px;
+        }
+        
+        .navbar-link:hover,
+        .navbar-link.active {
+            color: var(--color-text);
+            background: var(--color-bg-secondary);
+        }
+        
+        .navbar-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--color-text);
+            font-size: 24px;
+            cursor: pointer;
+            padding: 8px;
+        }
+        
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 16px var(--container-padding);
+            }
+            
+            .navbar-toggle {
+                display: block;
+            }
+            
+            .navbar-menu {
+                position: fixed;
+                top: 60px;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                background: rgba(10, 10, 15, 0.98);
+                padding: var(--spacing-md);
+                gap: var(--spacing-xs);
+                transform: translateY(-150%);
+                opacity: 0;
+                transition: all var(--transition-normal);
+                pointer-events: none;
+            }
+            
+            .navbar-menu.open {
+                transform: translateY(0);
+                opacity: 1;
+                pointer-events: all;
+            }
+            
+            .navbar-link {
+                width: 100%;
+                text-align: center;
+                padding: 14px;
+            }
+        }
+        
+        /* ================= HERO SECTION ================= */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 140px var(--spacing-xxl) var(--spacing-xxl);
+            gap: var(--spacing-xl);
+            flex-wrap: wrap;
+        }
+        
+        .hero-content {
+            flex: 1;
+            min-width: 300px;
+            max-width: 600px;
+        }
+        
+        .hero-title {
+            margin-bottom: var(--spacing-md);
+            line-height: 1.1;
+        }
+        
+        .hero-title .name {
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-subtitle {
+            font-size: 18px;
+            color: var(--color-text-secondary);
+            margin-bottom: var(--spacing-lg);
+            font-weight: 400;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: var(--spacing-sm);
+            flex-wrap: wrap;
+        }
+        
+        .hero-image-wrapper {
+            flex-shrink: 0;
+            width: 300px;
+            height: 380px;
+            position: relative;
+        }
+        
+        .hero-image-wrapper::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            background: var(--gradient-primary);
+            border-radius: var(--radius-xl);
+            opacity: 0.3;
+            filter: blur(15px);
+            z-index: -1;
+        }
+        
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: var(--radius-xl);
+            border: 2px solid var(--color-border);
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 140px var(--container-padding) var(--spacing-xl);
+            }
+            
+            .hero-content {
+                max-width: 100%;
+            }
+            
+            .hero-buttons {
+                justify-content: center;
+            }
+            
+            .hero-image-wrapper {
+                width: 240px;
+                height: 300px;
+            }
+        }
+        
+        /* ================= BUTTONS ================= */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 26px;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            font-size: 14px;
+            transition: all var(--transition-normal);
+            cursor: pointer;
+            border: none;
+        }
+        
+        .btn-primary {
+            background: var(--color-primary);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: var(--color-primary-hover);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            border: 1px solid var(--color-border-hover);
+            color: var(--color-text);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--color-bg-secondary);
+            border-color: var(--color-text-secondary);
+        }
+        
+        /* ================= SECTION HEADER ================= */
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--spacing-xl);
+        }
+        
+        .section-title {
+            margin-bottom: var(--spacing-xs);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+        }
+        
+        .section-subtitle {
+            color: var(--color-text-secondary);
+            font-size: 16px;
+            margin-top: var(--spacing-sm);
+        }
+        
+        /* ================= ABOUT SECTION ================= */
+        .about-content {
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .about-text {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+        
+        /* ================= CARDS ================= */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-md);
+            max-width: var(--container-max);
+            margin: 0 auto;
+        }
+        
+        .card {
+            background: var(--color-bg-secondary);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius-lg);
+            transition: all var(--transition-normal);
+            border: 1px solid transparent;
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            background: var(--color-bg-tertiary);
+            border-color: var(--color-border);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .card-icon {
+            font-size: 32px;
+            margin-bottom: var(--spacing-sm);
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: var(--spacing-xs);
+            color: var(--color-text);
+        }
+        
+        .card-description {
+            font-size: 14px;
+            color: var(--color-text-secondary);
+            margin: 0;
+        }
+        
+        /* ================= SKILLS SPECIFIC ================= */
+        .skill-card {
+            text-align: center;
+        }
+        
+        .skill-card .card-icon {
+            font-size: 40px;
+            margin-bottom: var(--spacing-md);
+        }
+        
+        /* ================= PROJECT SPECIFIC ================= */
+        .project-card {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .project-card .card-icon {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--color-bg);
+            border-radius: var(--radius-md);
+            font-size: 24px;
+        }
+        
+        /* ================= CONTACT SECTION ================= */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-md);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .contact-card {
+            background: var(--color-bg-secondary);
+            padding: var(--spacing-md);
+            border-radius: var(--radius-lg);
+            text-decoration: none;
+            color: var(--color-text);
+            transition: all var(--transition-normal);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            border: 1px solid transparent;
+        }
+        
+        .contact-card:hover {
+            background: var(--color-bg-tertiary);
+            transform: translateY(-5px);
+            border-color: var(--color-border);
+        }
+        
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--gradient-primary);
+            border-radius: var(--radius-md);
+            font-size: 20px;
+            color: white;
+            flex-shrink: 0;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .contact-label {
+            font-size: 12px;
+            color: var(--color-text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .contact-value {
+            font-weight: 600;
+            font-size: 14px;
+        }
+        
+        /* ================= CV DOWNLOAD ================= */
+        .cv-download-wrapper {
+            text-align: center;
+            margin-top: var(--spacing-xl);
+        }
+        
+        .cv-btn {
+            background: var(--gradient-secondary);
+            color: white;
+            font-weight: 600;
+            padding: 16px 32px;
+            border: none;
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            font-size: 15px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all var(--transition-normal);
+        }
+        
+        .cv-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(99, 102, 241, 0.4);
+        }
+        
+        /* ================= FOOTER ================= */
+        .footer {
+            text-align: center;
+            padding: var(--spacing-lg);
+            color: var(--color-text-muted);
+            border-top: 1px solid var(--color-border);
+            font-size: 14px;
+        }
+        
+        .footer a {
+            color: var(--color-primary);
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        /* ================= UTILITIES ================= */
+        .visually-hidden {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        
+        /* Animation Keyframes */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .animate-fade-in-up {
+            animation: fadeInUp 0.6s ease forwards;
+        }
+        
+        .delay-1 { animation-delay: 0.1s; }
+        .delay-2 { animation-delay: 0.2s; }
+        .delay-3 { animation-delay: 0.3s; }
+        .delay-4 { animation-delay: 0.4s; }
+    </style>
+</head>
+<body>
+    <!-- Skip to Content Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <a href="#" class="navbar-logo" aria-label="Rahmadi Subagio Portfolio">PORTFOLIO</a>
+        
+        <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle menu" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <ul class="navbar-menu" id="navbarMenu" role="menubar">
+            <li role="none"><a href="#about" class="navbar-link" role="menuitem">About</a></li>
+            <li role="none"><a href="#skills" class="navbar-link" role="menuitem">Skills</a></li>
+            <li role="none"><a href="#projects" class="navbar-link" role="menuitem">Projects</a></li>
+            <li role="none"><a href="#contact" class="navbar-link" role="menuitem">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-in-up" id="hero-title">
+                    Hi, I'm <span class="name">Rahmadi Subagio</span>
+                </h1>
+                <p class="hero-subtitle animate-fade-in-up delay-1">
+                    A passionate web developer focused on creating elegant digital solutions, 
+                    creative experiences, and solving complex problems through code.
+                </p>
+                <div class="hero-buttons animate-fade-in-up delay-2">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Hire Me
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <i class="fas fa-folder-open"></i>
+                        View Projects
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper animate-fade-in-up delay-3">
+                <img 
+                    src="rahmadi_01.png" 
+                    alt="Foto profil Rahmadi Subagio" 
+                    class="hero-image"
+                    width="300"
+                    height="380"
+                >
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section class="section" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title" id="about-title">About Me</h2>
+                    <p class="section-subtitle">Get to know me</p>
+                </header>
+                <div class="about-content">
+                    <p class="about-text">
+                        I am a motivated and enthusiastic web developer with a passion for creating 
+                        modern, responsive, and user-friendly websites. I enjoy learning new technologies, 
+                        building digital solutions, and collaborating with others to bring ideas to life.
+                        <br><br>
+                        With a strong foundation in HTML, CSS, and Python, I'm continuously expanding 
+                        my skills to stay updated with the latest web development trends. I believe 
+                        in clean code, meaningful design, and delivering value through technology.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Skills Section -->
+        <section class="section" id="skills" aria-labelledby="skills-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title" id="skills-title">Skills</h2>
+                    <p class="section-subtitle">Technologies & tools I work with</p>
+                </header>
+                
+                <div class="cards-grid">
+                    <article class="card skill-card">
+                        <div class="card-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h3 class="card-title">HTML & CSS</h3>
+                        <p class="card-description">Semantic HTML, modern CSS, Flexbox, Grid, and responsive design</p>
+                    </article>
+                    
+                    <article class="card skill-card">
+                        <div class="card-icon">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <h3 class="card-title">Python</h3>
+                        <p class="card-description">Backend development, scripting, and automation</p>
+                    </article>
+                    
+                    <article class="card skill-card">
+                        <div class="card-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3 class="card-title">Problem Solving</h3>
+                        <p class="card-description">Analytical thinking and creative solutions to complex challenges</p>
+                    </article>
+                    
+                    <article class="card skill-card">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="card-title">Communication</h3>
+                        <p class="card-description">Clear and effective communication with teams and clients</p>
+                    </article>
+                    
+                    <article class="card skill-card">
+                        <div class="card-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="card-title">Creative Thinking</h3>
+                        <p class="card-description">Innovative ideas and unique approaches to projects</p>
+                    </article>
+                    
+                    <article class="card skill-card">
+                        <div class="card-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h3 class="card-title">Microsoft Office</h3>
+                        <p class="card-description">Word, Excel, PowerPoint for documentation and presentations</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Projects Section -->
+        <section class="section" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title" id="projects-title">Projects</h2>
+                    <p class="section-subtitle">Some of my recent work</p>
+                </header>
+                
+                <div class="cards-grid">
+                    <article class="card project-card">
+                        <div class="card-icon">
+                            <i class="fas fa-terminal"></i>
+                        </div>
+                        <h3 class="card-title">Console Applications</h3>
+                        <p class="card-description">Command-line tools and utility programs built with Python for various tasks</p>
+                    </article>
+                    
+                    <article class="card project-card">
+                        <div class="card-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3 class="card-title">Portfolio Website</h3>
+                        <p class="card-description">Responsive personal portfolio website showcasing skills and projects</p>
+                    </article>
+                    
+                    <article class="card project-card">
+                        <div class="card-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3 class="card-title">Data Entry System</h3>
+                        <p class="card-description">Efficient data management system for organizing and processing information</p>
+                    </article>
+                    
+                    <article class="card project-card">
+                        <div class="card-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3 class="card-title">Mini Library</h3>
+                        <p class="card-description">Book management system for tracking and organizing library collections</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section class="section" id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title" id="contact-title">Contact</h2>
+                    <p class="section-subtitle">Get in touch with me</p>
+                </header>
+                
+                <div class="contact-grid">
+                    <a href="tel:+6289531056987" class="contact-card" aria-label="Call Rahmadi Subagio">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-info">
+                            <span class="contact-label">Phone</span>
+                            <span class="contact-value">+62 895 3105 6987</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://wa.me/6289531056987" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="Chat on WhatsApp">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-info">
+                            <span class="contact-label">WhatsApp</span>
+                            <span class="contact-value">Message me</span>
+                        </div>
+                    </a>
+                    
+                    <a href="mailto:rahmadisubagio86@email.com" class="contact-card" aria-label="Send email to Rahmadi Subagio">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-info">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">rahmadisubagio86@email.com</span>
+                        </div>
+                    </a>
+                    
+                    <a href="https://github.com/nightylove" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="Visit GitHub profile">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="contact-info">
+                            <span class="contact-label">GitHub</span>
+                            <span class="contact-value">@nightylove</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="cv-download-wrapper">
+                    <button id="downloadCV" class="cv-btn" aria-label="Download CV">
+                        <i class="fas fa-download"></i>
+                        Download CV
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Rahmadi Subagio. All rights reserved.</p>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script>
+        // ================= NAVBAR SCROLL EFFECT =================
+        const navbar = document.getElementById('navbar');
+        let lastScroll = 0;
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            // Add scrolled class
+            if (currentScroll > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            
+            lastScroll = currentScroll;
+        });
+        
+        // ================= MOBILE MENU TOGGLE =================
+        const navbarToggle = document.getElementById('navbarToggle');
+        const navbarMenu = document.getElementById('navbarMenu');
+        
+        navbarToggle.addEventListener('click', () => {
+            const isOpen = navbarMenu.classList.toggle('open');
+            navbarToggle.setAttribute('aria-expanded', isOpen);
+            
+            // Toggle icon
+            const icon = navbarToggle.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+        });
+        
+        // Close menu when clicking a link
+        document.querySelectorAll('.navbar-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navbarMenu.classList.remove('open');
+                navbarToggle.setAttribute('aria-expanded', 'false');
+                const icon = navbarToggle.querySelector('i');
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-times');
+            });
+        });
+        
+        // ================= ACTIVE LINK HIGHLIGHTING =================
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.navbar-link');
+        
+        function highlightActiveLink() {
+            const scrollY = window.pageYOffset;
+            
+            sections.forEach(section => {
+                const sectionHeight = section.offsetHeight;
+                const sectionTop = section.offsetTop - 200;
+                const sectionId = section.getAttribute('id');
+                
+                if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${sectionId}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }
+        
+        window.addEventListener('scroll', highlightActiveLink);
+        
+        // ================= SMOOTH SCROLL =================
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // ================= CV DOWNLOAD =================
+        const cvButton = document.getElementById('downloadCV');
+        
+        // Google Drive file ID (replace with your actual file ID)
+        const fileId = '1g8gNYD0ggmOBcmsgGgZWmA__7ueVqUW2';
+        const viewLink = `https://drive.google.com/file/d/${fileId}/view`;
+        const downloadLink = `https://drive.google.com/uc?export=download&id=${fileId}`;
+        
+        cvButton.addEventListener('click', () => {
+            // Open view link in new tab
+            window.open(viewLink, '_blank');
+            
+            // Create and trigger download
+            const downloadAnchor = document.createElement('a');
+            downloadAnchor.href = downloadLink;
+            downloadAnchor.download = 'CV_Rahmadi_Subagio.pdf';
+            downloadAnchor.target = '_blank';
+            document.body.appendChild(downloadAnchor);
+            downloadAnchor.click();
+            document.body.removeChild(downloadAnchor);
+        });
+        
+        // ================= INITIALIZE =================
+        // Set initial active link
+        highlightActiveLink();
+    </script>
+</body>
+</html>
